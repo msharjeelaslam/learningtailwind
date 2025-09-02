@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@layer components{
+
+/*    .mainDivs{
+        @apply w-[450px] h-[282px] border border-[#c9c9c9] rounded-xl translate-x-[10px]
+    }
+
+    .upperDiv{
+        @apply flex justify-between w-[325px] h-[80px]  translate-x-[23px] translate-y-[23px]
+    }
+
+    .rightDivInUpperDiv{
+        @apply translate-y-[-3px]
+    }
+
+    .iconDivInUpperDiv{
+        @apply w-[48px] h-[48px] rounded-xl bg-blue-100 flex justify-center items-center 
+
+    }
+
+    .iconsInUpperDiv{
+        @apply text-blue-600 
+    }
+
+    .nameInUpperDiv{
+        @apply font-sans text-xl font-medium
+    }
+
+    .roleInUpperDiv{
+        @apply font-sans text-base text-blue-600 
+    }
+
+    .roleDetail{
+        @apply font-sans text-[15px] text-[#878787] translate-x-[25px] translate-y-[10px]
+    }
+
+    .expertiseTxt{
+        @apply font-sans text-base font-medium translate-x-[25px] translate-y-[24px]
+    }
+
+    .expertiseSection{
+        @apply flex w-[290px] flex-wrap  justify-between translate-x-[30px] translate-y-[37px]
+    }
+
+    .actualExpertise{
+        @apply text-[13px] font-sans font-medium
+    }
+    */
+}
